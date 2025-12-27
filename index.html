@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Inputs -->
+  <div class="form">
+    <input type="number" id="amount" placeholder="500">
+    <input type="text" id="category" placeholder="food">
+    <input type="text" id="note" placeholder="">
+    <button onclick="addExpense()">Add expense</button>
+  </div>
+
+
+
+  <!-- Expense List -->
+  <div id="expense-list"></div>
+
+  <!-- Total -->
+  <h2 id="total">Total expense: 0</h2>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
